@@ -29,4 +29,36 @@ html, body, * {
 }
 .title__number--fourth {
   color: #99C2FF;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 1em;
+}
+.container__button {
+  background-color: #FFF;
+  width: 30%;
+  max-width: 16em;
+  margin: 0 auto;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 1em 0;
+  cursor: pointer;
+  border-radius: 2em;
+  transition: all 0.3s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1em;
+}
+.container__button:hover {
+  background-color: #cdcdcd;
+  transform: translateY(-0.3em);
+  font-weight: bold;
+}
+.container__button__icon {
+  background-color: transparent;
+  padding: 0;
 }/*# sourceMappingURL=index.css.map */
