@@ -1,0 +1,19 @@
+.title{
+    display: flex;
+    justify-content: center;
+    font-weight: bold;
+    &__number{
+        padding: .1em;  
+        font-size: 6rem;
+        font-family: "Bungee", sans-serif;
+        &--first{
+            color: #E6F0FF;
+        }
+        &--third{
+            color: #CCE0FF;
+        }
+        &--fourth{
+            color: #99C2FF;
+        }
+    }
+}

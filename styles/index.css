@@ -1,0 +1,32 @@
+html, body, * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+* {
+  background-color: rgb(177, 129, 255);
+  text-align: center;
+  padding: 2em;
+  font-family: "Open Sans", sans-serif;
+}
+
+.title {
+  display: flex;
+  justify-content: center;
+  font-weight: bold;
+}
+.title__number {
+  padding: 0.1em;
+  font-size: 6rem;
+  font-family: "Bungee", sans-serif;
+}
+.title__number--first {
+  color: #E6F0FF;
+}
+.title__number--third {
+  color: #CCE0FF;
+}
+.title__number--fourth {
+  color: #99C2FF;
+}/*# sourceMappingURL=index.css.map */
