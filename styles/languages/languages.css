@@ -1,0 +1,21 @@
+.container{
+    display: flex;
+    gap: 1.5em;
+    position: absolute;
+    top: 3em;
+    right: 3em;
+}
+.container__flag{
+    height: 40px;
+    width: 60px;
+    filter: grayscale(100%);
+    transition: all 0.5s ease;
+    cursor: pointer;
+}
+.container__flag:hover{
+    filter: none;
+    transform: translateY(-.2em);
+}
+.enabled{
+    filter: none;
+}
