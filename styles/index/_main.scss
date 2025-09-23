@@ -1,6 +1,7 @@
 .container{
     display: flex;
-    justify-content: center;
+    flex: 1;
+    justify-content: start;
     flex-direction: column;
     gap: 1em;
     &__button{

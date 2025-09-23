@@ -1,14 +1,18 @@
-html, body, * {
-  box-sizing: border-box;
+html, body {
+  height: 100%;
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
 }
 
-* {
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
   background-color: rgb(177, 129, 255);
-  text-align: center;
-  padding: 2em;
   font-family: "Open Sans", sans-serif;
+  text-align: center;
+  overflow: hidden;
 }
 
 .title {
@@ -33,7 +37,8 @@ html, body, * {
 
 .container {
   display: flex;
-  justify-content: center;
+  flex: 1;
+  justify-content: start;
   flex-direction: column;
   gap: 1em;
 }
@@ -61,4 +66,9 @@ html, body, * {
 .container__button__icon {
   background-color: transparent;
   padding: 0;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
 }/*# sourceMappingURL=index.css.map */
